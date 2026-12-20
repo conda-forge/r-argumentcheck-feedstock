@@ -3,7 +3,7 @@
 
 package:
   name: r-argumentcheck
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6c4222bc7e9cefbdabdc2e4336d851f3939b22d01b26c77ab49e8bb77e3dfd55
 
 build:
-  number: 1007
+  number: 1008
   noarch: generic
   rpaths:
     - lib/R/lib/
